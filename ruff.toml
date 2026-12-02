@@ -1,10 +1,12 @@
+line-length = 100
+
 [lint]
 select = ["ALL"]
 ignore = [
-    "D203",
-    "D213",
-    "COM812",
-    "T201",
-    "S311",
-    "CPY001",  
+    "D203",    # conflicts with D211
+    "D213",    # conflicts with D212
+    "COM812",  # conflicts with the formatter
+    "T201",    # print() is fine in a demo script
+    "S311",    # random is not used for cryptography here
+    "CPY001",  # no copyright header needed in a student project
 ]
